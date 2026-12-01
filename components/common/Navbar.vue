@@ -31,7 +31,6 @@
           >
             <a
               class="nav-link"
-              data-bs-toggle="dropdown"
               href="/"
               role="button"
               aria-haspopup="true"
@@ -48,7 +47,7 @@
             <a
               class="nav-link dropdown-toggle"
               data-bs-toggle="dropdown"
-              href="/"
+              href="#"
               role="button"
               aria-haspopup="true"
               aria-expanded="false"

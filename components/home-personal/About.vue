@@ -7,37 +7,21 @@
             <div class="img">
               <img src="/assets/imgs/header/p2.jpg" alt="" />
             </div>
-            <span class="icon">
-              <img src="/assets/imgs/resume/icon1.png" alt="" />
-            </span>
-            <span class="icon">
-              <img src="/assets/imgs/resume/icon2.png" alt="" />
-            </span>
-            <span class="icon">
-              <img src="/assets/imgs/resume/icon3.png" alt="" />
-            </span>
-            <span class="icon">
-              <img src="/assets/imgs/resume/icon4.png" alt="" />
-            </span>
           </div>
         </div>
         <div class="col-lg-7 valign">
           <div class="cont">
-            <h6 class="sub-title main-color mb-30">About Me</h6>
+            <h6 class="sub-title main-color mb-30"></h6>
             <div class="text">
               <h4 class="mb-30">
                 I&apos;m
                 <span class="fw-200">
                   Creative Director and UI-UX Designer
                 </span>
-                from Sydney, Australia, working in web development and print
-                media.
+                
               </h4>
               <p>
-                I enjoy turning complex problems into simple, beautiful and
-                intuitive designs. My aim is to bring across your message and
-                identity in the most creative way. I created web design for many
-                famous brand companies.
+                Somos uma organização não governamental e sem fins econômicos que trabalha na gestão técnica, administrativa e política do Voleibol Master no Estado do Rio de Janeiro
               </p>
 
               <div class="numbers mt-50">
@@ -47,8 +31,8 @@
                       class="item bord-thin-top pt-30 d-flex align-items-end mt-20"
                     >
                       <div>
-                        <h3 class="fw-300 mb-10">100%</h3>
-                        <h6 class="p-color sub-title">Clients Satisfaction</h6>
+                        <h3 class="fw-300 mb-10">60</h3>
+                        <h6 class="p-color sub-title">Equipes Federadas</h6>
                       </div>
                       <div class="ml-auto">
                         <div class="icon-img-40">
@@ -62,8 +46,8 @@
                       class="item bord-thin-top pt-30 d-flex align-items-end mt-20"
                     >
                       <div>
-                        <h3 class="fw-300 mb-10">6700</h3>
-                        <h6 class="p-color sub-title">Projects Completed</h6>
+                        <h3 class="fw-300 mb-10">2000</h3>
+                        <h6 class="p-color sub-title">Atletas Federados</h6>
                       </div>
                       <div class="ml-auto">
                         <div class="icon-img-40">

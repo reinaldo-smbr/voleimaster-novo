@@ -10,10 +10,10 @@
         <div class="col-lg-4">
           <div class="column md-mb50">
             <h6 class="sub-title mb-30">INSTITUCIONAL</h6>
-            <h6 class="p-color fw-400">
+            <p class="p-color fw-400">
               FEDERAÇÃO DE VOLEIBOL MASTER<br />
               DO RIO DE JANEIRO
-            </h6>
+            </p>
             <h6 class="mt-30 mb-15">
               <a href="mailto:contato@voleimasterrj.com.br">contato@voleimasterrj.com.br</a>
             </h6>

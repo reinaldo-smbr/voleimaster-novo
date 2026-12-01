@@ -4,18 +4,12 @@
       <div class="sec-head mb-80">
         <div class="d-flex align-items-center">
           <div>
-            <span class="sub-title main-color mb-5">Our Portfolio</span>
+            <span class="sub-title main-color mb-5">conheça os torneios da FVMR</span>
             <h3 class="fw-600 fz-50 text-u d-rotate wow">
               <span class="rotate-text">
-                Selected <span class="fw-200">Works.</span>
+                Calendário de  <span class="fw-200">Competições</span>
               </span>
             </h3>
-          </div>
-          <div class="ml-auto vi-more">
-            <a href="/portfolio-grid" class="butn butn-sm butn-bord radius-30">
-              <span>View All</span>
-            </a>
-            <span class="icon ti-arrow-top-right"></span>
           </div>
         </div>
       </div>
@@ -26,19 +20,17 @@
               <div class="cont">
                 <div>
                   <div class="mb-15">
-                    <a href="/portfolio-grid" class="tag"> Figma </a>
-                    <a href="/portfolio-grid" class="tag"> Web Design </a>
+                    <a href="/portfolio-grid" class="tag"> Quadra </a>
                   </div>
-                  <h4>Cutter mobile app</h4>
+                  <h4>Supercopa 2026 - 2ª Etapa</h4>
                 </div>
                 <div>
                   <p>
-                    We’re a full stack firm that can help you from strategy to
-                    launch, and anywhere in between.
+                    25 e 26 de Abril - Copacabana
                   </p>
                   <a href="/project-details" class="underline mt-15">
                     <span class="text main-color sub-title">
-                      View Details <i class="ti-arrow-top-right"></i>
+                      Saiba mais  <i class="ti-arrow-top-right"></i>
                     </span>
                   </a>
                 </div>
@@ -46,7 +38,7 @@
             </div>
             <div class="col-lg-7">
               <div class="img">
-                <img src="/assets/imgs/works/1/1.jpg" alt="" />
+                <img src="/assets/imgs/eventos/supercopa.webp" alt="" />
               </div>
             </div>
           </div>
@@ -175,14 +167,6 @@
             </div>
           </div>
         </div>
-      </div>
-    </div>
-    <div class="sec-bottom mt-100">
-      <div class="main-bg d-flex align-items-center">
-        <h6 class="fz-14 fw-400">
-          More than <span class="fw-600"> 200+ companies</span>
-          trusted us worldwide
-        </h6>
       </div>
     </div>
   </section>

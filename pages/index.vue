@@ -8,7 +8,6 @@
     <div id="smooth-content">
       <main class="main-bg o-hidden">
         <Header />
-        <Marq />
         <About />
         <Portfolio />
         <Skills />
@@ -33,7 +32,6 @@ import Header from '@/components/home-personal/Header';
 import Clients from '@/components/common/Clients';
 import Blog from '@/components/home-digital-agency/Blog';
 import Testimonials from '@/components/home-modern-studio/Testimonials';
-import Marq from '@/components/home-personal/Marq';
 import About from '@/components/home-personal/About';
 import Portfolio from '@/components/home-personal/Portfolio';
 import Skills from '@/components/home-personal/Skills';

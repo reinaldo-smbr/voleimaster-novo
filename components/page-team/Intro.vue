@@ -14,13 +14,13 @@
         <div class="col-lg-6">
           <div class="imgs">
             <div class="img1">
-              <img src="/assets/imgs/intro/2.jpg" alt="" />
+              <img src="/assets/imgs/team/quem-somos-01.webp" alt="" />
             </div>
             <div class="img2">
-              <img src="/assets/imgs/intro/03.jpg" alt="" />
+              <img src="/assets/imgs/team/quem-somos-02.webp" alt="" />
             </div>
             <div class="img3">
-              <img src="/assets/imgs/intro/04.jpg" alt="" />
+              <img src="/assets/imgs/team/quem-somos-03.webp" alt="" />
             </div>
           </div>
         </div>

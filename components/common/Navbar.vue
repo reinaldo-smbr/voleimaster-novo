@@ -48,7 +48,7 @@
             <a
               class="nav-link dropdown-toggle"
               data-bs-toggle="dropdown"
-              href="#"
+              href="/"
               role="button"
               aria-haspopup="true"
               aria-expanded="false"

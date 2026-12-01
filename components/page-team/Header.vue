@@ -2,7 +2,7 @@
   <header
     class="page-header bg-img section-padding valign"
     data-background="/assets/imgs/header/quem-somos.webp"
-    data-overlay-dark="2"
+    data-overlay-dark="1"
   >
     <div class="container pt-80">
       <div class="row">

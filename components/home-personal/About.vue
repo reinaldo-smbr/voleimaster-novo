@@ -14,15 +14,14 @@
             <h6 class="sub-title main-color mb-30">Faça parte da FVMR</h6>
             <div class="text">
               <h4 class="mb-30">
-                I&apos;m
+                Traga sua Equipe
                 <span class="fw-200">
-                  Creative Director and UI-UX Designer
+                   e dispute os torneios oficiais
                 </span>
                 
               </h4>
               <p>
-                Somos uma organização não governamental e sem fins econômicos que trabalha na gestão técnica, administrativa e política do Voleibol Master no Estado do Rio de Janeiro
-              </p>
+                A FVMR convida clubes e atletas a se federarem. Integre uma comunidade com mais de 1.500 competidores e dispute os principais circuitos de quadra e praia da nossa federação.  </p>
 
               <div class="numbers mt-50">
                 <div class="row lg-marg">
@@ -31,7 +30,7 @@
                       class="item bord-thin-top pt-30 d-flex align-items-end mt-20"
                     >
                       <div>
-                        <h3 class="fw-300 mb-10">+60</h3>
+                        <h3 class="fw-300 mb-10">+160</h3>
                         <h6 class="p-color sub-title">Equipes Federadas</h6>
                       </div>
                       <div class="ml-auto">
@@ -46,7 +45,7 @@
                       class="item bord-thin-top pt-30 d-flex align-items-end mt-20"
                     >
                       <div>
-                        <h3 class="fw-300 mb-10">+1000</h3>
+                        <h3 class="fw-300 mb-10">+1500</h3>
                         <h6 class="p-color sub-title">Atletas Federados</h6>
                       </div>
                       <div class="ml-auto">

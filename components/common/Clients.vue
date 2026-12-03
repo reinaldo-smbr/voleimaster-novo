@@ -5,9 +5,8 @@
         <div class="col-lg-6 col-md-10">
           <div class="sec-head text-center mb-80">
             <h3>
-              We&apos;re proud to work with <br />
-              a
-              <span class="opacity-7">diverse range of companies.</span>
+              Conheça 
+              <span class="opacity-7"> os nossos colaboradores</span>
             </h3>
           </div>
         </div>
@@ -63,12 +62,7 @@
         </Swiper>
       </div>
       <div class="sec-bottom mt-100">
-        <div class="main-bg d-flex align-items-center">
-          <h6 class="fz-14 fw-400">
-            More than <span class="fw-400"> 200+ companies</span>
-            trusted us worldwide
-          </h6>
-        </div>
+        
       </div>
     </div>
   </section>

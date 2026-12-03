@@ -10,28 +10,25 @@
         <Header />
         <About />
         <Portfolio />
-        <Skills />
-        <Testimonials />
-        <Clients />
+        <Feat />
         <Blog />
-        <Marq2 />
+        <clients /> 
       </main>
       <Footer />
     </div>
   </div>
 </template>
 <script setup>
+import Feat from '@/components/home-main/Feat';
 import Lines from '@/components/common/Lines';
 import ProgressScroll from '@/components/common/ProgressScroll';
 import Cursor from '@/components/common/cusor';
 import LoadingScreen from '@/components/common/loader';
 import Footer from '@/components/common/Footer';
 import Navbar from '@/components/common/Navbar';
-import Marq2 from '@/components/common/Marq2';
 import Header from '@/components/home-personal/Header';
 import Clients from '@/components/common/Clients';
 import Blog from '@/components/home-digital-agency/Blog';
-import Testimonials from '@/components/home-modern-studio/Testimonials';
 import About from '@/components/home-personal/About';
 import Portfolio from '@/components/home-personal/Portfolio';
 import Skills from '@/components/home-personal/Skills';

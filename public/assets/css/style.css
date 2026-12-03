@@ -220,7 +220,7 @@ figure {
 }
 
 .sub-bg {
-  background: #140e6e !important;
+  background: #155f92 !important;
 }
 
 .sub-bg2 {
@@ -229,6 +229,10 @@ figure {
 
 .p-color {
   color: #c6c8c9;
+}
+
+.p-white {
+  color: #ffffff;
 }
 
 .btn:hover,
@@ -4518,7 +4522,7 @@ body.loaded {
   height: 220px;
   line-height: 220px;
   border: 1px solid rgba(225, 255, 255, 0.1);
-  border-radius: 50%;
+  border-radius: 20%;
 }
 
 /* Contact

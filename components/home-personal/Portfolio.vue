@@ -20,17 +20,20 @@
               <div class="cont">
                 <div>
                   <div class="mb-15">
-                    <a href="/portfolio-grid" class="tag"> Quadra </a>
+                    <a  class="tag"> Areia </a>
                   </div>
                   <h4>Supercopa 2026 - 2ª Etapa</h4>
                 </div>
+                <p class="p-white">
+                    Vem aí a 2ª e última etapa do CCMVP e o palco não poderia ser outro: Copacabana! Dias 25 e 26 de abril, no Posto 3, a areia vai ferver com grandes jogos, muita energia positiva e a verdadeira festa do vôlei master do Rio de Janeiro!
+                  </p>
                 <div>
                   <p>
-                    25 e 26 de Abril - Copacabana
+                    25 e 26 de Abril - Copacabana - Posto 3
                   </p>
                   <a href="/project-details" class="underline mt-15">
                     <span class="text main-color sub-title">
-                      Saiba mais  <i class="ti-arrow-top-right"></i>
+                      Acesse o Evento <i class="ti-arrow-top-right"></i>
                     </span>
                   </a>
                 </div>
@@ -49,27 +52,30 @@
               <div class="cont">
                 <div>
                   <div class="mb-15">
-                    <a href="/portfolio-grid" class="tag"> Figma </a>
-                    <a href="/portfolio-grid" class="tag"> Web Design </a>
+                    <a  class="tag"> Areia </a>
+                    <a  class="tag"> Quadra </a>
                   </div>
-                  <h4>Cutter mobile app</h4>
-                </div>
-                <div>
-                  <p>
-                    We’re a full stack firm that can help you from strategy to
-                    launch, and anywhere in between.
+                  <h4>Brazil Open de Volei Master 2026</h4>
+                </div> 
+                  <p class="p-white">
+                   4 dias de pura paixão pelo esporte, reunindo atletas de todo o Brasil e também de fora, mostrando que o vôlei master está mais forte do que nunca! </p>
+                  <div>
+                   <p>
+                   20 a 24 de maio - Rio de Janeiro  ( Quadra e Areias)
                   </p>
                   <a href="/project-details" class="underline mt-15">
+                    <button>
                     <span class="text main-color sub-title">
-                      View Details <i class="ti-arrow-top-right"></i>
+                      Acesse o Evento <i class="ti-arrow-top-right"></i>
                     </span>
+                  </button>
                   </a>
                 </div>
               </div>
             </div>
             <div class="col-lg-7">
               <div class="img">
-                <img src="/assets/imgs/works/1/2.jpg" alt="" />
+                <img src="/assets/imgs/eventos/brasilopen.webp" alt="" />
               </div>
             </div>
           </div>
@@ -80,15 +86,14 @@
               <div class="cont">
                 <div>
                   <div class="mb-15">
-                    <a href="/portfolio-grid" class="tag"> Figma </a>
-                    <a href="/portfolio-grid" class="tag"> Web Design </a>
+                    <a class="tag"> Quadra </a>
                   </div>
-                  <h4>Cutter mobile app</h4>
+                  <h4>Campeonato Estadual de Vôlei Master 2026</h4>
                 </div>
+                <p class="p-white">A competição reúne mais de 1000 atletas, de 30 a 70 anos, competindo nas quadras do Rio de Janeiro. Reconhecida pela International Masters Games Association (IMGA), é considerada o maior campeonato master em extensão do mundo.</p>
                 <div>
                   <p>
-                    We’re a full stack firm that can help you from strategy to
-                    launch, and anywhere in between.
+                  12 de Julho até 01 de Novembro
                   </p>
                   <a href="/project-details" class="underline mt-15">
                     <span class="text main-color sub-title">
@@ -100,74 +105,12 @@
             </div>
             <div class="col-lg-7">
               <div class="img">
-                <img src="/assets/imgs/works/1/3.jpg" alt="" />
+                <img src="/assets/imgs/eventos/carioca_26.webp" alt="" />
               </div>
             </div>
           </div>
         </div>
-        <div class="card-item sub-bg">
-          <div class="row">
-            <div class="col-lg-5">
-              <div class="cont">
-                <div>
-                  <div class="mb-15">
-                    <a href="/portfolio-grid" class="tag"> Figma </a>
-                    <a href="/portfolio-grid" class="tag"> Web Design </a>
-                  </div>
-                  <h4>Cutter mobile app</h4>
-                </div>
-                <div>
-                  <p>
-                    We’re a full stack firm that can help you from strategy to
-                    launch, and anywhere in between.
-                  </p>
-                  <a href="/project-details" class="underline mt-15">
-                    <span class="text main-color sub-title">
-                      View Details <i class="ti-arrow-top-right"></i>
-                    </span>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-7">
-              <div class="img">
-                <img src="/assets/imgs/works/1/4.jpg" alt="" />
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="card-item sub-bg">
-          <div class="row">
-            <div class="col-lg-5">
-              <div class="cont">
-                <div>
-                  <div class="mb-15">
-                    <a href="/portfolio-grid" class="tag"> Figma </a>
-                    <a href="/portfolio-grid" class="tag"> Web Design </a>
-                  </div>
-                  <h4>Cutter mobile app</h4>
-                </div>
-                <div>
-                  <p>
-                    We’re a full stack firm that can help you from strategy to
-                    launch, and anywhere in between.
-                  </p>
-                  <a href="/project-details" class="underline mt-15">
-                    <span class="text main-color sub-title">
-                      View Details <i class="ti-arrow-top-right"></i>
-                    </span>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-7">
-              <div class="img">
-                <img src="/assets/imgs/works/1/5.jpg" alt="" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+     </div>
     </div>
   </section>
 </template>

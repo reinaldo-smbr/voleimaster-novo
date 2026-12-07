@@ -31,7 +31,6 @@ import Clients from '@/components/common/Clients';
 import Blog from '@/components/home-digital-agency/Blog';
 import About from '@/components/home-personal/About';
 import Portfolio from '@/components/home-personal/Portfolio';
-import Skills from '@/components/home-personal/Skills';
 
 useHead({
   bodyAttrs: {

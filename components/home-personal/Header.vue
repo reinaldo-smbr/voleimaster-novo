@@ -1,44 +1,36 @@
 <template>
   <div
     class="header header-personal valign bg-img"
-    data-background="/assets/imgs/header/p0.jpg"
-    data-overlay-dark="2"
+    data-background="/assets/imgs/header/estadual_2027_2.png"
+    data-overlay-dark="4"
   >
     <div class="container ontop">
       <div class="row">
-        <div class="col-lg-7">
+        <div class="col-lg-7 color-white">
+          <p>lkjlkjflkd</p>
           <div class="caption">
-            <h6 class="mb-15">
-              <span class="icon-img-30 mr-10">
-                <img src="/assets/imgs/header/hi.png" alt="" />
-              </span>
-              Alô Você
-            </h6>
-            <h1 class="fw-700 mb-10">
-              I&apos;m Oliver <span class="main-color">Jackson</span>
+            <h1 class="mb-15">
+             Campeonato Estadual Volei Master 2027
             </h1>
-            <h3>I am a product designer</h3>
+            <p class="fw-700 mb-10">
+             <img src="" alt="">
+            </p>
+            <h3>Participe de tamporada de 2027</h3>
             <div class="row">
               <div class="col-lg-9">
                 <div class="text mt-30">
                   <p>
-                    From the inception of a project to its completion, we employ
-                    a comprehensive and holistic approach.
+                    Increva sua Equipe
                   </p>
                 </div>
                 <div class="d-flex align-items-center mt-60">
                   <a
-                    href="/page-contact"
+                    href="/contato"
                     class="butn butn-md butn-bord radius-30"
                   >
-                    <span class="text">Contact Me</span>
+                    <span class="text">Inscreva-se</span>
                   </a>
-                  <div class="icon-img-60 ml-20">
-                    <img
-                      src="/assets/imgs/icon-img/arrow-down-big.png"
-                      alt=""
-                    />
-                  </div>
+                  
                 </div>
               </div>
             </div>

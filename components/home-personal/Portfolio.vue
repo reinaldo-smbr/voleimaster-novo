@@ -20,9 +20,42 @@
               <div class="cont">
                 <div>
                   <div class="mb-15">
-                    <a  class="tag"> Areia </a>
+                    <a  class="tag"> Quadra </a>
                   </div>
-                  <h4>Supercopa 2026 - 2ª Etapa</h4>
+                  <h4>Campeonato Estadual Master 2027</h4>
+                </div>
+                <p class="p-white">
+                    Vem aí a 2ª e última etapa do CCMVP e o palco não poderia ser outro: Copacabana! Dias 25 e 26 de abril, no Posto 3, a areia vai ferver com grandes jogos, muita energia positiva e a verdadeira festa do vôlei master do Rio de Janeiro!
+                  </p>
+                <div>
+                  <p>
+                    25 e 26 de Abril - Copacabana - Posto 3
+                  </p>
+                  <a href="/project-details" class="underline mt-15">
+                    <span class="text main-color sub-title">
+                      Acesse o Evento <i class="ti-arrow-top-right"></i>
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <div class="img">
+                <img src="/assets/imgs/eventos/estadual_2027.webp" alt="" />
+              </div>
+            </div>
+          </div>
+          
+        </div>
+        <div class="card-item sub-bg">
+          <div class="row">
+            <div class="col-lg-5">
+              <div class="cont">
+                <div>
+                  <div class="mb-15">
+                    <a  class="tag"> Quadra </a>
+                  </div>
+                  <h4>Campeonato Estadual Master 2027</h4>
                 </div>
                 <p class="p-white">
                     Vem aí a 2ª e última etapa do CCMVP e o palco não poderia ser outro: Copacabana! Dias 25 e 26 de abril, no Posto 3, a areia vai ferver com grandes jogos, muita energia positiva e a verdadeira festa do vôlei master do Rio de Janeiro!
@@ -45,6 +78,7 @@
               </div>
             </div>
           </div>
+          
         </div>
         <div class="card-item sub-bg">
           <div class="row">

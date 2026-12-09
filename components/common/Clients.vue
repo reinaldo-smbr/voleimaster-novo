@@ -27,7 +27,7 @@
           <SwiperSlide>
             <div class="item">
               <div class="img icon-img-100">
-                <img src="/assets/imgs/brands/c1.svg" alt="" />
+                <img src="/assets/imgs/brands/prefeitura_esportes.png" alt="" />
               </div>
             </div>
           </SwiperSlide>

@@ -71,23 +71,30 @@
 import { Swiper, SwiperSlide } from 'swiper/vue';
 const swiperOptions = {
   speed: 600,
-  slidesPerView: 5,
+  slidesPerView: 2,
   loop: true,
-  spaceBetween: 40,
+  spaceBetween: 20,
   centeredSlides: false,
 
   breakpoints: {
-    // when window width is >= 640px
-    640: {
+    // when window width is >= 0px
+    0: {
       loop: true,
       slidesPerView: 2,
       spaceBetween: 20,
       centeredSlides: false,
     },
-    // when window width is >= 768px
-    600: {
+    // when window width is >= 640px
+    640: {
       loop: true,
       slidesPerView: 3,
+      spaceBetween: 25,
+      centeredSlides: false,
+    },
+    // when window width is >= 992px
+    992: {
+      loop: true,
+      slidesPerView: 4,
       spaceBetween: 30,
       centeredSlides: false,
     },
@@ -101,3 +108,28 @@ const swiperOptions = {
   },
 };
 </script>
+<style scoped>
+.clients-carso.in-circle .item {
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  line-height: normal;
+  margin: 0 auto;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.clients-carso.in-circle .item .img {
+  width: 100%;
+  max-width: 100px;
+}
+
+.clients-carso.in-circle .item .img img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+</style>
